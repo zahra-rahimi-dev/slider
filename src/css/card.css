@@ -1,0 +1,129 @@
+.card-group{
+    width: 100%;
+    padding:  30px;
+    background-color: #8b8b8b;
+    text-align: center;
+    .card-1{
+        width: 24%;
+        background-color: whitesmoke;
+        border-radius: 20px;
+        -webkit-border-radius: 20px;
+        -moz-border-radius: 20px;
+        -ms-border-radius: 20px;
+        -o-border-radius: 20px;
+        display: inline-block;
+        overflow: hidden;
+        & img{
+            width: 100%;
+        }
+        & p{
+            text-align: justify;
+            padding: 0px 10px;
+        }
+        & a{
+            width: 150px;
+            height: 50px;
+            background-color: blueviolet;
+            display: inline-block;
+            margin-bottom: 20px;
+            line-height: 50px;
+            text-decoration: none;
+            text-transform: capitalize;
+            color: whitesmoke;
+        }
+
+}
+    .card-2{
+        width: 24%;
+        background-color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        overflow: hidden;
+        & img{
+            width: 100%;
+        }
+                & p{
+            text-align: justify;
+            padding: 0px 10px;
+        }
+                & a{
+            width: 150px;
+            height: 50px;
+            background-color: blueviolet;
+            display: inline-block;
+            margin-bottom: 20px;
+            line-height: 50px;
+            text-decoration: none;
+            text-transform: capitalize;
+            color: whitesmoke;
+        }
+
+
+
+}
+    .card-3{
+        width: 24%;
+        background-color: whitesmoke;
+        border-radius: 20px;
+        display: inline-block;
+        overflow: hidden;
+        & img{
+            width: 100%;
+        }
+                & p{
+            text-align: justify;
+            padding: 0px 10px;
+        }
+                & a{
+            width: 150px;
+            height: 50px;
+            background-color: blueviolet;
+            display: inline-block;
+            margin-bottom: 20px;
+            line-height: 50px;
+            text-decoration: none;
+            text-transform: capitalize;
+            color: whitesmoke;
+        }
+
+
+}
+}
+/* .test{
+    width: 300px;
+    height: 100px;
+    background-color: crimson;
+    overflow: scroll;
+    margin: 20px auto;
+    padding: 20px;
+    } */
+
+    /* 
+    abc
+     */
+     /* #test{
+        width: 100%;
+        height: 300px;
+        background-color: crimson;
+     } */
+
+        .info{
+        width: 100%;
+        height: 300px;
+        background-color: aqua;
+     }
+          .data{
+        width: 100%;
+        height: 300px;
+        background-color: limegreen;
+     }
+
+          /* div{
+        width: 100%;
+        height: 300px;
+        background-color: rosybrown;
+     } */
+
+
+    
+

@@ -1,0 +1,29 @@
+.parent{
+    width: 100%;
+    padding: 20px;
+    background-color: #2b2b2b;
+    text-align: center;
+}
+/* .parent :where(.child1,.child2,.child3,.child4){
+width: 250px;
+height: 250px;
+background-color: crimson;
+display: inline-block;
+}
+.child1{
+    background-color: aqua;
+} */
+/* 100 */
+.parent :is(.child1,.child2,#kaim,div){
+width: 250px;
+height: 250px;
+background-color: crimson;
+display: inline-block;
+}
+/* 010 */
+.child1{
+    background-color: aqua;
+}
+.parent .child1,.child2,.child3,.child4{
+    
+}

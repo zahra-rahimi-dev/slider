@@ -1,0 +1,68 @@
+.footer{
+    width: 100%;
+    padding: 20px;
+    background-color: #5b5b5b;
+    .form{
+        width: 50%;
+        margin: 0 auto;
+        background-color: blueviolet;
+        & form{
+           background-color: aquamarine; 
+           width: 50%;
+           margin: 0 auto;
+           .inputcontainer{
+            padding: 10px 0px;
+            /* padding-top: 5px; */
+            background-color: rosybrown;
+            .label{
+                display: inline-block;
+            margin: 10px;
+            }
+            & input{
+                width: 50%;
+                display: block;
+                margin-left: 5px;
+                border: unset;
+                outline: unset;
+                padding: 5px;
+                transition: 300ms;
+                color: aqua;
+                &:focus{
+                    width: 100%;
+                    /* width: calc(100% - 10px); */
+                 } 
+                 &::placeholder{
+                    color: limegreen;
+                 }
+                 &.btn{ 
+                     width: fit-content; 
+                     margin-left: auto;
+                     margin-right: 20px;
+                     padding: 0px 15px;
+                     cursor: pointer;
+                     background-color: deeppink;
+                     color: whitesmoke;
+                 } 
+                 &.select{
+                    accent-color: crimson;
+                 }
+                }
+           }
+        }
+    }
+}
+.karim{
+    width: 250px;
+    height: 250px;
+    background-color: crimson;
+    margin: 60px auto;
+    outline-width: 10px;
+    outline-style: solid;
+    outline-color: lime;
+    /* outline: lime solid 10px; */
+    outline-offset: 20px;
+}
+.fa-gun{
+    font-size: 400px;
+    color: crimson;
+}
